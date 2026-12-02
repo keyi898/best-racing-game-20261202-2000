@@ -1,21 +1,20 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apex Lap GP — circuit racing</title>
-<link rel="stylesheet" href="./style.css">
+<title>Lantern Loop GP — top-down circuit racer</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<canvas id="race-canvas" aria-label="Apex Lap GP: drive with arrow keys or WASD, brake early for corners, finish 3 laps first"></canvas>
-<div id="menu">
-  <h1>APEX LAP GP</h1>
-  <p class="tagline">Three laps. Six cars. Brake late, lose the corner.</p>
-  <button id="start-button" type="button">Start race</button>
-  <p class="controls">Drive: Arrow keys / WASD &nbsp;·&nbsp; Handbrake: Space &nbsp;·&nbsp; Mouse: hold to steer toward cursor<br>
-  Pause: P &nbsp;·&nbsp; Restart: R &nbsp;·&nbsp; Mute: M</p>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">
+    <strong>Lantern Loop GP</strong> · 3 laps · 6 cars ·
+    Arrows / WASD drive · Space handbrake · P pause · R restart · M mute ·
+    Hold mouse to steer toward cursor
+  </div>
 </div>
-<p id="status" role="status" aria-live="polite"></p>
-<script type="module" src="./src/main.js"></script>
+<script type="module" src="src/main.js"></script>
 </body>
 </html>
